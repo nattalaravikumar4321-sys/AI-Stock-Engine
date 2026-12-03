@@ -43,3 +43,15 @@ A strategy may be considered for further approval only after all of these are sa
 6. A separate explicit human approval; no automatic promotion from paper to live trading.
 
 No present result satisfies all six gates.
+
+# First-hour pivot/VWAP pullback
+
+`FIRST_HOUR_PIVOT_VWAP_PULLBACK_V1` is implemented as an experimental,
+paper-only research evaluator in `first_hour_strategy.py`. It uses completed
+five-minute underlying candles, previous-session floor pivots, session VWAP,
+a 38.2%-61.8% pullback zone, a continuation candle, an exhaustion filter and
+the next pivot as its target reference.
+
+It is **not validated for profitability**, is not admitted to automatic paper
+entries yet, and cannot place broker orders. Admission requires independent
+intraday replay plus observed historical option bid/ask validation after costs.

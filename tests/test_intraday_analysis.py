@@ -219,3 +219,13 @@ def test_during_session_does_not_flag_future_slots_as_missing():
     assert result["session_status"] == "SESSION_IN_PROGRESS"
     assert result["session_missing_full_count"] is None
     assert result["session_missing_candles"] == 0
+
+
+def test_intraday_record_exposes_experimental_first_hour_strategy_status():
+    result = analyze_intraday(
+        sample_history(), "TEST", now=pd.Timestamp("2026-11-06 09:36", tz="Asia/Kolkata")
+    )
+    setup = result["first_hour_pullback"]
+    assert setup["strategy_id"] == "FIRST_HOUR_PIVOT_VWAP_PULLBACK_V1"
+    assert setup["strategy_status"] == "EXPERIMENTAL_PAPER_ONLY"
+    assert setup["triggered"] is False

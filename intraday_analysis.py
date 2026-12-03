@@ -194,6 +194,12 @@ def analyze_intraday(
     if invalid_row_count:
         data_quality = "INVALID_ROWS_DROPPED" if data_quality == "OK" else data_quality + "_AND_INVALID_ROWS"
 
+    # Keep the experimental setup visible in the same saved intraday record.
+    # The evaluator is deliberately not used by automatic paper admission yet.
+    from first_hour_strategy import evaluate_first_hour_pullback
+
+    first_hour_setup = evaluate_first_hour_pullback(df, symbol=symbol, now=now)
+
     return {
         "symbol": symbol,
         "candle_source": candle_source,
@@ -249,6 +255,7 @@ def analyze_intraday(
         "signal": signal,
         "signal_note": "Confluence count, not a probability or trade recommendation; manual validation required.",
         "completed_candles": int(len(today)),
+        "first_hour_pullback": first_hour_setup,
     }
 
 
