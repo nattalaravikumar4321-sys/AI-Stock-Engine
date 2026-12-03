@@ -1,6 +1,6 @@
 # Current release: 4.0.8 — simplified morning dashboard
 
-The primary application now has four clear areas: Dashboard, Paper Trading, Telegram Settings and Advanced Tools. The Dashboard combines verified morning-analysis progress, the fresh session Top Three and automatic paper-trading status. Existing research tools remain available under Advanced Tools; credentials, Telegram settings, paper history and broker read-only safeguards are preserved.
+The primary application now has three clear areas: Dashboard, Paper Trading and Settings. The Dashboard combines verified morning-analysis progress, the fresh session Top Three and automatic paper-trading status. Telegram remains the default Settings screen, while specialist research and backtesting tools remain available under Settings → Technical tools. Credentials, Telegram settings, paper history and broker read-only safeguards are preserved.
 
 For the 23 November 2026 implementation review, remaining gaps and December roadmap, read [STRATEGY_REVIEW_2026_11_23.md](STRATEGY_REVIEW_2026_11_23.md). Install with the one-click learning-week updater and follow [LEARNING_WEEK.md](LEARNING_WEEK.md). Current market monitoring and paper simulation remain local; actual-money broker orders are disabled. Native Windows acceptance and actual forward results still require verification.
 
