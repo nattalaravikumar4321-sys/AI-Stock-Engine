@@ -1,0 +1,10 @@
+{
+  "start": "2026-01-01",
+  "end": "2026-12-31",
+  "holidays": ["2026-01-26", "2026-03-03", "2026-03-26", "2026-03-31", "2026-04-03", "2026-04-14", "2026-05-01", "2026-05-28", "2026-06-26", "2026-09-14", "2026-10-02", "2026-10-20", "2026-11-10", "2026-11-24", "2026-12-25"],
+  "source": "https://www.nseindia.com/resources/exchange-communication-holidays",
+  "source_document": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+  "source_reference": "NSE/CMTR/71775, 12 December 2025",
+  "verified_on": "2026-11-23",
+  "note": "Official regular-session holiday circular; excludes weekend and Muhurat/special sessions. Later official changes must still be reviewed."
+}

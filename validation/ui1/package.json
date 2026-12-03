@@ -1,0 +1,12 @@
+{
+  "ui_build": "4.0.2-ui1",
+  "engine_version": "4.0.2",
+  "zip_integrity": "PASS",
+  "manifest_sha256": "PASS",
+  "python_matches_185_test_extracted_build": "PASS",
+  "protected_engine_files_byte_identical": true,
+  "strategy_fingerprint_unchanged": true,
+  "bundled_fonts_and_theme": "PASS",
+  "private_data_excluded": true,
+  "manifest_files": 163
+}

@@ -1,0 +1,8 @@
+{
+  "version": "4.0.1",
+  "broker_order_call_scan": "PASS (test_security_v3.py includes all root Python files)",
+  "live_quote_trial_tests": "163 full-suite tests, observed quote simulation only",
+  "real_orders_placed": false,
+  "external_messages_sent": false,
+  "windows_scheduler_live_verification": false
+}

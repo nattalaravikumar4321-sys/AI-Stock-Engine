@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#0e8573"
+backgroundColor = "#f4f7fb"
+secondaryBackgroundColor = "#edf2f7"
+textColor = "#1b2a41"
+font = "Inter"
+headingFont = "Manrope"
+baseFontSize = 16
+baseRadius = "0.65rem"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#111e35"
+secondaryBackgroundColor = "#1c2c47"
+textColor = "#e7edf6"
+primaryColor = "#76e1c4"

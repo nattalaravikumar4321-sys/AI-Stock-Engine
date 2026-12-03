@@ -1,0 +1,17 @@
+{
+  "ui_build": "4.0.2-ui1",
+  "navigation_pages": 17,
+  "browser_errors": [],
+  "bundled_fonts_loaded": true,
+  "external_font_requests": [],
+  "demo_scan_three_wait_cards": true,
+  "telegram_password_input_preserved": true,
+  "paper_trial_cannot_arm_in_demo": true,
+  "viewports": [
+    1440,
+    1366,
+    390
+  ],
+  "mobile_horizontal_overflow": false,
+  "real_market_calls_or_messages": false
+}

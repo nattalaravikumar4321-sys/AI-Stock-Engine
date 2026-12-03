@@ -1,0 +1,11 @@
+{
+  "engine": "4.0.3",
+  "development_suite_before_final_readiness_addition": "227 passed",
+  "targeted_automatic_readiness_and_ui": "22 passed",
+  "official_primary_csv_headers": "12/12 HTTP 200",
+  "membership_collector_symbols": 183,
+  "matches_user_universe": 139,
+  "actual_sdk_wire_format": "PASS without network",
+  "strategy_weights_thresholds_stops_targets": "byte identical to 4.0.2 UI2",
+  "Windows_Kite_Telegram_operation": "LOCAL VERIFICATION PENDING"
+}

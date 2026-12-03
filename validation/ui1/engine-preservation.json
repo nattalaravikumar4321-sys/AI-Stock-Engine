@@ -1,0 +1,25 @@
+{
+  "ui_build": "4.0.2-ui1",
+  "engine_version": "4.0.2",
+  "strategy_fingerprint": "0771e201bb5e9fb642110a53a47224fa0b31b0f9f1722001eeda979424787e00",
+  "files": {
+    "paper_trial.py": "4761bcf43775bbb7614caf7a31bb7d5a9855018b77c92eee08e23146b9fb23a3",
+    "opportunity_engine.py": "a8c2f91e4f2ac3cd6181c589be107bc148344227ad6931b5d54c18e270c0e040",
+    "risk.py": "864d8fd402df3462e926929b0ba29b61463f3dc09ecedfc30181d4e83c05b790",
+    "paper_simulator.py": "0c4296e963d3f52c1a4ecb9fb9cea5de1ed81663681875f88e6908373efb43b2",
+    "contracts.py": "f067c448e7b10793547f385ed3258ef32acdefd7bdfd2f15f5f395d595d887e9",
+    "research_service.py": "240fa92f241a022a40ed7e8b252fc6f0b0a313f1635b5e1a5beefab9d4f8ca75",
+    "research_workflow.py": "f77fb482ad6f0933b8e340fe331a4b7aec57219ba07ed71a6a3ac9f020650f4c",
+    "weekly_intelligence.py": "a8658a3773b33cf8e9d6b816925d2ce590c15cf036e63493f9fe0250b70457c9",
+    "timeframe_intelligence.py": "3dd74133e2eab7afe5c89e599963b0c96336e0dca87b5ce4c2a1e9919788ef9c",
+    "version.py": "e6327819ad18065977d9cb9ea4ec63b6b33e9d4390616d82e06919bc713a653f",
+    "notifications.py": "d6d2dfc47c4002d77c298c6ee2e92c969c7c1df82e175912cbc0fe96ed2329b0",
+    "alerts.py": "66337c3ce9bc141693cd16c018832ace4bbff0ce0fdf603f25197c189b62487e",
+    "engine.py": "0f6d12c67f3012945f90ab04d47deab909f8a4b4e35001ae8a5405126e1105be",
+    "scheduled_report.py": "2e2d384fad4aafda468ebc6b91c6345e6cf92ed6a20662dad7a9f794dde5b975",
+    "install_scheduler.ps1": "80329e9ae891fc7e5860d0c4b76ed51045d73aeb08d219e6dde96d2acfe9b504"
+  },
+  "protected_files_byte_identical": true,
+  "strategy_fingerprint_unchanged": true,
+  "note": "Computed against the saved pre-design baseline; no user credential files inspected."
+}

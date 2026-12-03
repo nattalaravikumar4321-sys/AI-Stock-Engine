@@ -1,0 +1,12 @@
+{
+  "build": "4.0.2-ui2",
+  "engine_version": "4.0.2",
+  "test_result": "200 passed in 21.76s",
+  "protected_strategy_files_unchanged": true,
+  "strategy_fingerprint": "0771e201bb5e9fb642110a53a47224fa0b31b0f9f1722001eeda979424787e00",
+  "limits": [
+    "No live market verification in this environment",
+    "No verified trader performance or selection algorithm",
+    "No automatic +10-point paper exits or changed live strategy"
+  ]
+}

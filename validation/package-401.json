@@ -1,0 +1,10 @@
+{
+  "version": "4.0.1",
+  "zip_integrity": "PASS",
+  "manifest_sha256_checks": "PASS",
+  "python_code_matches_163_test_extracted_build": "PASS",
+  "runtime_credentials_data_excluded": "PASS",
+  "manifest_files": 128,
+  "archive": "AI-Stock-Engine-4.0.1.zip",
+  "note": "Final SHA-256 is in external SHA256SUMS.txt to avoid self-referential artifact hashes."
+}

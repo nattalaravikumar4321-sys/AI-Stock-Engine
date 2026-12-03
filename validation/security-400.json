@@ -1,0 +1,9 @@
+{
+  "version": "4.0.0",
+  "broker_order_call_scan": "PASS",
+  "root_python_files_scanned": 45,
+  "credential_tests": "See test_foundation_v3.py, test_security_v3.py and mocked Telegram regressions",
+  "live_credentials_supplied": false,
+  "real_orders_placed": false,
+  "external_messages_sent": false
+}

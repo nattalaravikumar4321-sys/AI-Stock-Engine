@@ -1,0 +1,28 @@
+{
+  "version": "4.0.0",
+  "url": "loopback Streamlit only",
+  "browser": "Chromium via Playwright",
+  "navigation_pages_passed": 16,
+  "pages": [
+    "Pre-Market",
+    "Live Scanner",
+    "Top Three",
+    "Option Contract & Risk",
+    "Events & News",
+    "Backtest",
+    "Paper Trading",
+    "Performance & Logs",
+    "Weekly Momentum",
+    "Corporate Calendar",
+    "Earnings Research",
+    "Market Environment",
+    "Model & Journal Research",
+    "Settings & Alerts",
+    "Advanced Data Sources"
+  ],
+  "demo_scan_and_wait_shortlist": "PASS",
+  "telegram_password_input": "PASS",
+  "browser_errors": [],
+  "external_messages_sent": false,
+  "live_market_verification": false
+}

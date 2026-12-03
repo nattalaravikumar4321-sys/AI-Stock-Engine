@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest-cov==7.1.0
+ruff==0.17.5
+playwright==1.65.1

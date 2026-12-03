@@ -1,0 +1,212 @@
+{
+  "version": "4.0.1",
+  "grouped_checks": 93,
+  "counts": {
+    "PARTIAL": 19,
+    "PASS": 68,
+    "BLOCKED": 6
+  },
+  "note": "Counts are not a completion percentage. PASS refers to inspected/tested offline software behavior, not live certification.",
+  "limitations": [
+    {
+      "id": "M1",
+      "requirement": "Professional AI-powered stock-options opportunity discovery",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "opportunity_engine.py; alerts.py; notifications.py; tests/test_complete_research.py",
+      "remaining": "Research/ML software implemented; professional performance and selection advantage have not been established from real data."
+    },
+    {
+      "id": "M2",
+      "requirement": "Early opportunities rather than chasing extended moves",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "opportunity_engine.py; alerts.py; notifications.py; tests/test_complete_research.py",
+      "remaining": "Compression/reversal/relative acceleration and live extension/remaining-RR gates implemented; measured early-entry advantage is unverified."
+    },
+    {
+      "id": "1.2",
+      "requirement": "Review all earlier v0.5 functionality and trading conversations/journals/results",
+      "baseline_3_0_1": "BLOCKED",
+      "status_4_0_0": "BLOCKED",
+      "evidence": "AUDIT.md; learning_intelligence.py; legacy/; tests/test_complete_research.py",
+      "remaining": "Unavailable v0.5 archive, earlier private conversations and actual personal trading history cannot be reviewed."
+    },
+    {
+      "id": "1.3",
+      "requirement": "Identify verified successful/unsuccessful trades and recurring mistakes",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "BLOCKED",
+      "evidence": "AUDIT.md; learning_intelligence.py; legacy/; tests/test_complete_research.py",
+      "remaining": "Journal-analysis importer is implemented; verified lessons about YOUR prior wins/losses require actual sourced records."
+    },
+    {
+      "id": "1.4",
+      "requirement": "Convert verified lessons into measured, tested live rules",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "BLOCKED",
+      "evidence": "AUDIT.md; learning_intelligence.py; legacy/; tests/test_complete_research.py",
+      "remaining": "Hypothesis/evaluation framework exists; no actual historical observations were supplied for empirical promotion into live rules."
+    },
+    {
+      "id": "2.1",
+      "requirement": "Comprehensive Returns Wealth public research and source provenance",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "RETURNS_WEALTH_RESEARCH.md (public-source review and feature comparison)",
+      "remaining": "Public homepage and accessible claims reviewed; strategy route unavailable. Proprietary architecture, audits, registration and broker execution were not independently verified."
+    },
+    {
+      "id": "3.4a",
+      "requirement": "Separate weekly bullish and bearish momentum rankings",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "weekly_intelligence.py; timeframe_intelligence.py; engine.py; tests/test_complete_research.py",
+      "remaining": "Weekly directional products span the eligible daily universe; live option liquidity is deeply checked for up to ten screening candidates, not every ranked name."
+    },
+    {
+      "id": "3.4c",
+      "requirement": "Remaining opportunity after risk, volatility, costs and CE/PE liquidity",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "weekly_intelligence.py; timeframe_intelligence.py; engine.py; tests/test_complete_research.py",
+      "remaining": "Remaining underlying reward/risk, spread/depth/IV/theta/event screens and costs exist. Expected option-buying edge after costs is unvalidated."
+    },
+    {
+      "id": "4.1a",
+      "requirement": "Quarterly Q1\u2013Q4 / annual results, board meetings, earnings calls, guidance, presentations",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "event_intelligence.py; earnings_intelligence.py; source_registry.py; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "Structured event types, NSE board/results feed, announcements and IR/import adapters exist; universal automatic call/guidance/presentation coverage is not established."
+    },
+    {
+      "id": "4.1b",
+      "requirement": "Dividends, splits/bonus, M&A, contracts, approvals, promoter/shareholding, material/policy events",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "event_intelligence.py; earnings_intelligence.py; source_registry.py; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "NSE actions and issuer filings tracked; unscheduled contract/regulatory/shareholding/policy disclosures are triaged, not universally parsed from every original document."
+    },
+    {
+      "id": "4.2b",
+      "requirement": "Official NSE/BSE plus company IR/reliable sources",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "event_intelligence.py; earnings_intelligence.py; source_registry.py; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "Automatic NSE schedules plus configurable official/BSE/company IR feeds/imports. No complete BSE/company-specific scraper or cross-source reconciliation guarantee."
+    },
+    {
+      "id": "4.2d",
+      "requirement": "Comparable historical reactions and volatility/direction implications",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "event_intelligence.py; earnings_intelligence.py; source_registry.py; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "Sourced daily/intraday studies and option pre/post-capture comparisons implemented; comparable-event history not supplied."
+    },
+    {
+      "id": "4.3a",
+      "requirement": "Previous-quarter revenue/profit/margins, YoY/QoQ growth",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "event_intelligence.py; earnings_intelligence.py; source_registry.py; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "Actuals, quarterly comparisons and conservative XML/inline-XBRL supported. Unsupported PDF/taxonomy/context/basis requires reviewed structured import."
+    },
+    {
+      "id": "4.3c",
+      "requirement": "Pre-results announcements/sector/five-day momentum/futures OI/option IV",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "event_intelligence.py; earnings_intelligence.py; source_registry.py; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "Pre/post-results brief joins announcements, weekly/sector/FUT/option evidence; coverage depends on available sourced statements and observations."
+    },
+    {
+      "id": "4.3d",
+      "requirement": "Historical earnings moves and unusual positioning before announcements",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "event_intelligence.py; earnings_intelligence.py; source_registry.py; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "Positioning proxies and event studies implemented; historical earnings/chain dataset needed to measure unusual pre-event behavior."
+    },
+    {
+      "id": "4.4a",
+      "requirement": "Actual-vs-expectation earnings/revenue surprise, guidance/margin comparison",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "event_intelligence.py; earnings_intelligence.py; source_registry.py; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "Actual/dated-estimate surprises and margins implemented; guidance is retained as original disclosure/review context, not universally extracted numeric forecasts."
+    },
+    {
+      "id": "4.4b",
+      "requirement": "Post-results price/gap/volume/IV/option-premium reaction confirmation",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "event_intelligence.py; earnings_intelligence.py; source_registry.py; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "Four price/fundamental cases, post-release bars, volume and captured IV/premium changes implemented; historical quote/financial completeness unverified."
+    },
+    {
+      "id": "5.4",
+      "requirement": "Geopolitics, central banks, inflation/employment and international economic calendar",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "global_market.py; market_intelligence.py; market_context.py; institutional_flows.py; source_registry.py",
+      "remaining": "BLS calendar, official Fed/ECB/RBI releases, optional official ICS/CSV and recent macro news. Coverage of geopolitical and global upcoming events is inherently partial."
+    },
+    {
+      "id": "5.10",
+      "requirement": "Important domestic economic developments",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "global_market.py; market_intelligence.py; market_context.py; institutional_flows.py; source_registry.py",
+      "remaining": "Official RBI releases and configured/imported domestic calendars supported; no exhaustive machine-readable domestic macro calendar guaranteed."
+    },
+    {
+      "id": "6.2",
+      "requirement": "Every eligible stock evaluated across weekly momentum, sector RS, price, volume, futures OI, options/IV, events, regime",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "engine.py; research_service.py; research_workflow.py; weekly_intelligence.py",
+      "remaining": "All eligible names receive completed daily/weekly first-stage analysis. Expensive futures/options/intraday/earnings work is bounded to ten candidates per cycle; other rows disclose missing factors."
+    },
+    {
+      "id": "7.7",
+      "requirement": "Determine whether buying is appropriate; poor reward/risk and volatility pricing rejection",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "options_intelligence.py; derivatives_intelligence.py; risk.py; tests/test_complete_research.py",
+      "remaining": "Option buying rejected for execution/IV/event/remaining-RR failures; thresholds are unvalidated research hypotheses, not measured positive expectancy."
+    },
+    {
+      "id": "8.3",
+      "requirement": "Validate/refine these weights using out-of-sample history",
+      "baseline_3_0_1": "MISSING",
+      "status_4_0_0": "BLOCKED",
+      "evidence": "opportunity_engine.py; evaluation.py; research_service.py; tests/test_complete_research.py",
+      "remaining": "Full seven-factor replay, train-only selection/default comparator and forward input capture implemented. Actual out-of-sample weight validation requires authorized point-in-time snapshots/options/events."
+    },
+    {
+      "id": "9.0",
+      "requirement": "Automated 08:00 IST workflow and closer-to-open refresh on valid trading days",
+      "baseline_3_0_1": "PARTIAL",
+      "status_4_0_0": "PARTIAL",
+      "evidence": "scheduled_report.py; install_scheduler.ps1; research_workflow.py; tests/test_complete_research.py",
+      "remaining": "Real Windows task installer, time/calendar guards and overlapping-job protection supplied. Installation/execution, PC availability and daily login remain local verification."
+    },
+    {
+      "id": "V2",
+      "requirement": "Actual Windows setup, broker login, live NSE/Kite endpoints and feeds",
+      "baseline_3_0_1": "BLOCKED",
+      "status_4_0_0": "BLOCKED",
+      "evidence": "ACCEPTANCE_REPORT.md; validation/; tests/",
+      "remaining": "No access to the user Windows environment/current authenticated Zerodha session. Actual feed availability, local scheduler and Telegram phone delivery not verified."
+    },
+    {
+      "id": "V3",
+      "requirement": "Real historical options/full-strategy accuracy and institutional/event data verification",
+      "baseline_3_0_1": "BLOCKED",
+      "status_4_0_0": "BLOCKED",
+      "evidence": "ACCEPTANCE_REPORT.md; validation/; tests/",
+      "remaining": "Real historical full-model accuracy, institutional identity and complete earnings/option datasets cannot be verified from offline fixtures."
+    }
+  ]
+}

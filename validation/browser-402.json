@@ -1,0 +1,11 @@
+{
+  "version": "4.0.2",
+  "browser": "Chromium / Playwright",
+  "fixture": "isolated local settings and mocked API response; no real Telegram credentials",
+  "saved_token_hidden_after_save": true,
+  "distinct_401_error_shown": true,
+  "no_token_in_visible_page": true,
+  "browser_errors": [],
+  "real_messages_sent": false,
+  "user_pc_connection_verified": false
+}

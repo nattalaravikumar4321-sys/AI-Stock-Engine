@@ -1,0 +1,21 @@
+{
+  "version": "4.0.4",
+  "strategy_fingerprint": "7421c2512d6c11f2ae9254e21776696777d6d57438923eed35ec46b461921e2c",
+  "protected_files": {
+    "activate_learning_week.py": "108aa26a9e4489b7d57c9595120654f0f2ce67d911b003efbcd56ef465404cd7",
+    "autopilot.py": "80420123ee764399cdeeedb57d7d3382177fc2e405aefd5e15ecf49d37de6cfb",
+    "collection_plan.py": "4e38a88ae9a716e40c0c51b1af677585b8fd2fa5aa1607e23ab844776590e4cb",
+    "contracts.py": "21b23197b593755d46fb26154e1de26cd26bf74b7a4b6f2c55c4983e5f4c0cda",
+    "opportunity_engine.py": "a8c2f91e4f2ac3cd6181c589be107bc148344227ad6931b5d54c18e270c0e040",
+    "paper_learning.py": "51160c98492b76edd1087dd0367185c110e8e57f2269ca5027ea08dd8e7099cd",
+    "paper_notifications.py": "5fa7876bfcff721162ced5b194ebc29265a8db0b27c4e4ab2a633eae40e4b9ca",
+    "paper_simulator.py": "0c4296e963d3f52c1a4ecb9fb9cea5de1ed81663681875f88e6908373efb43b2",
+    "paper_trial.py": "560a199f805441bea5ff1ba7bfe3e54012abd010f6916873ec06aa16e3cb3d50",
+    "research_service.py": "e1a961b7279d8cf7e52aa902731198e24f8b1317ac45c31c930dc66bcb2c31fa",
+    "research_workflow.py": "a6a23d23f268e526bda538d2c67f9cd5ca468c55c353494388add6ce68e7a982",
+    "risk.py": "864d8fd402df3462e926929b0ba29b61463f3dc09ecedfc30181d4e83c05b790",
+    "timeframe_intelligence.py": "3dd74133e2eab7afe5c89e599963b0c96336e0dca87b5ce4c2a1e9919788ef9c",
+    "version.py": "52c2f54e5387b8da2313ae45ce0eb483ad9f99938af48d09ae110c6d17836f14",
+    "weekly_intelligence.py": "a8658a3773b33cf8e9d6b816925d2ce590c15cf036e63493f9fe0250b70457c9"
+  }
+}
